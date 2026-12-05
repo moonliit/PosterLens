@@ -1,8 +1,8 @@
-# Visualizador de características visuales de posters de películas
+# PosterLens: Visualizador de características visuales de posters de películas
 
 ## Integrantes
+- Ore Garcia, Alejandro (100%)
 - Ordoñez Del Carpio, Jyns (100%)
-- Ore garcia, Alejandro (100%)
 - Jara Cuya, Fátima (100%)
 - Sullón Silva, Jesús (100%)
 
@@ -14,4 +14,4 @@ Sin embargo, replican el mismo funcionamiento que las implementaciones de scikit
 
 ## Link a la página deployeada
 
-https://ml-proyecto-2-jwudj4cqjsmhzs4dspybsb.streamlit.app
+https://posterlens.streamlit.app/
