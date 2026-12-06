@@ -1,5 +1,2 @@
-build-essential
-curl
-software-properties-common
-git
-python3-opencv
+libgl1
+libglib2.0-0
